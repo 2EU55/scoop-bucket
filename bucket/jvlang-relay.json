@@ -1,0 +1,12 @@
+{
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to check 775 LLM API relay daily uptime & verified quotes (jvlangai.com/alive)",
+  "homepage": "https://jvlangai.com/alive",
+  "license": "MIT",
+  "url": "https://github.com/2EU55/jvlang-relay-go/archive/refs/tags/v0.1.0.zip",
+  "extract_dir": "jvlang-relay-go-0.1.0",
+  "notes": [
+    "Verify live green-light status before top-up: https://jvlangai.com/alive?utm_source=scoop",
+    "Remote Streamable HTTP MCP: https://jvlangai.com/mcp"
+  ]
+}
