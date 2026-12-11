@@ -1,0 +1,23 @@
+{
+  "version": "0.1.0",
+  "description": "Zero-dependency local /v1/responses 400/404 fixer (Vercel AI SDK, LangGraph, PydanticAI), Claude Thinking signature curl audit & desktop client configs.",
+  "homepage": "https://2eu55.github.io/responses-api-relay-fixer-kit/",
+  "license": "MIT",
+  "depends": "nodejs",
+  "url": "https://github.com/2EU55/responses-api-relay-fixer-kit/archive/refs/tags/v0.1.0.zip",
+  "hash": "b43e8b1599745c7b45f34303068854e8ae3003c542e00b78e012527e76297b3d",
+  "extract_dir": "responses-api-relay-fixer-kit-0.1.0",
+  "bin": [
+    [
+      "scripts/responses-relay-audit.mjs",
+      "jvlang-relay-fixer"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/2EU55/responses-api-relay-fixer-kit"
+  },
+  "autoupdate": {
+    "url": "https://github.com/2EU55/responses-api-relay-fixer-kit/archive/refs/tags/v$version.zip",
+    "extract_dir": "responses-api-relay-fixer-kit-$version"
+  }
+}
