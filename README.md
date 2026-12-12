@@ -17,3 +17,6 @@ scoop install jvlang-relay-fixer
 
 - macOS / Linux users: see [2EU55/homebrew-tap](https://github.com/2EU55/homebrew-tap)
 - Live Uptime Board: [https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=scoop_bucket&utm_medium=pkg&utm_campaign=g1030-21)
+
+<!-- JVLANG-SYNC-2026-12-12-W50 -->
+> **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
