@@ -1,6 +1,9 @@
 # 2EU55 Scoop Bucket (Windows CLI Tools for LLM API Relays)
 
-> **2026-12-11 Live Telemetry:** 775 monitored LLM API relays · 360 online (46.5%) · 413 down >=3 consecutive days (53.3%). Always verify green uptime at [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=scoop_bucket&utm_medium=pkg&utm_campaign=g1030-21).
+Windows [Scoop](https://scoop.sh/) bucket for zero-dependency LLM API relay troubleshooting and uptime inspection tools from [jvlangai.com](https://jvlangai.com/?utm_source=scoop_bucket&utm_campaign=g1030-20).
+
+> **2026-12-12 Live Telemetry ([`alive.json`](https://jvlangai.com/assets/v2/data/alive.json))**: **776** tracked relays — **356** stable, **7** recent fluctuations, **410** consecutive unreachable, **3** insufficient evidence.  
+> **Scope Notice**: Homepage reachability does **not** guarantee API call success or fund safety, and a single unreachable probe does not confirm shutdown. Always verify with a small test before topping up.
 
 ## Install on Windows (PowerShell)
 
@@ -13,10 +16,19 @@ scoop install jvlang-relay-fixer
 
 | Package | Version | Purpose |
 | :--- | :--- | :--- |
-| `jvlang-relay-fixer` | `0.1.0` | Offline `/v1/responses` 400/404 fallback patch generator (Vercel AI SDK / LangGraph / PydanticAI), Claude Thinking signature sanitized curl, and Immersive Translate / Raycast / Obsidian / Bob config rules |
+| `jvlang-relay-fixer` | `0.1.0` | Local `/v1/responses` 400/404 fallback helper (Vercel AI SDK / LangGraph / PydanticAI), Claude Thinking signature sanitized curl, and desktop client config rules |
+| `jvlang-relay` | `0.1.0` | Source archive for the Go relay uptime & quote CLI ([2EU55/jvlang-relay-go](https://github.com/2EU55/jvlang-relay-go)) |
 
-- macOS / Linux users: see [2EU55/homebrew-tap](https://github.com/2EU55/homebrew-tap)
-- Live Uptime Board: [https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=scoop_bucket&utm_medium=pkg&utm_campaign=g1030-21)
+## Direct Web Tools (Zero Key Upload)
 
-<!-- JVLANG-SYNC-2026-12-12-W50 -->
-> **2026-12-12 Live Benchmark Sync**: 356/776 LLM relays online (45.9%) · 95,881 outlier-cleaned quotes across 318 models (GPT-6.3 Astra `$8/$40` official vs `$4/$20` floor, Gemini 4 Argon 72h sunset) → Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-05) | FX Auditor: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=github&utm_campaign=g1030-05) | Turnkey Plans: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github&utm_campaign=g1030-05) (WeChat: `2EU5`)
+- **Live Uptime Board**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=scoop_bucket&utm_campaign=g1030-20)
+- **Balance-to-RMB Calculator**: [jvlangai.com/guides/api-cost#calculator](https://jvlangai.com/guides/api-cost?utm_source=scoop_bucket&utm_campaign=g1030-20#calculator)
+- **Multiplier & FX Auditor**: [jvlangai.com/tools/relay-rate-auditor](https://jvlangai.com/tools/relay-rate-auditor?utm_source=scoop_bucket&utm_campaign=g1030-20)
+- **Workflow 404 Path Fixer (n8n / Dify / Coze)**: [jvlangai.com/tools/workflow-relay-config](https://jvlangai.com/tools/workflow-relay-config?utm_source=scoop_bucket&utm_campaign=g1030-20)
+- **Remote Streamable HTTP MCP**: `https://jvlangai.com/mcp`
+- **macOS / Linux Homebrew Tap**: [2EU55/homebrew-tap](https://github.com/2EU55/homebrew-tap)
+
+## Disclosure & Contact
+
+- `USD_CREDIT` quotes reflect platform-internal credit units rather than verified bank FX rates; sponsored placements on jvlangai.com are clearly labeled and separated from organic uptime monitoring.
+- Account / Recharge Reference: [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=scoop_bucket&utm_campaign=g1030-20) · WeChat: `Fi1oveafs` (display name `2EU5`, third character is digit `1`).
